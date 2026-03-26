@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tortillería Yolotl HH | Sabor Natural</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-[#fdfaf0] text-gray-800 font-['Inter'] antialiased">
+
+<nav id="navbar" class="fixed top-0 w-full z-[100] border-b border-transparent bg-white/80 backdrop-blur-md transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center transition-all duration-300" id="nav-container">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-gradient-to-br from-yellow-400 to-green-600 rounded-xl flex items-center justify-center shadow-sm">
+        <i data-lucide="wheat" class="w-6 h-6 text-white"></i>
+      </div>
+      <span class="text-gray-900 font-bold text-xl tracking-tight">YOLOTL HH</span>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <a href="https://wa.me/528118966736?text=Hola%20quiero%20hacer%20un%20pedido%20de%20mayoreo"
+         target="_blank"
+         class="hidden md:flex items-center gap-2 bg-green-600 text-white px-5 py-2.5 rounded-full font-semibold hover:bg-green-700 transition-all hover:shadow-lg active:scale-95">
+        <i data-lucide="message-square" class="w-4 h-4"></i>
+        Mayoreo
+      </a>
+    </div>
+  </div>
+</nav>
+
+<section id="inicio" class="min-h-screen pt-20 flex items-center justify-center text-center px-6">
+  <div class="max-w-4xl">
+    <h1 class="hero-title text-5xl md:text-8xl font-extrabold text-gray-900 mb-6 leading-tight">
+      Tradición que<br>
+      <span class="bg-clip-text text-transparent bg-gradient-to-r from-yellow-500 to-green-600">
+        alimenta el alma
+      </span>
+    </h1>
+    <p class="hero-sub max-w-xl mx-auto text-lg md:text-xl text-gray-600 mb-10">
+      Tortillería Yolotl HH trae a García el auténtico sabor del maíz natural, recién hecho cada mañana.
+    </p>
+    <div class="hero-btns flex flex-col sm:flex-row justify-center gap-4">
+      <a href="#ubicacion" class="px-8 py-4 bg-yellow-500 text-white font-bold rounded-2xl shadow-xl shadow-yellow-200 hover:bg-yellow-600 hover:-translate-y-1 transition-all">
+        Cómo llegar
+      </a>
+      <a href="tel:8118966736" class="px-8 py-4 bg-white border border-gray-200 text-gray-700 font-bold rounded-2xl flex items-center gap-2 justify-center hover:bg-gray-50 hover:-translate-y-1 transition-all shadow-sm">
+        <i data-lucide="phone" class="w-5 h-5 text-green-600"></i>
+        81 1896 6736
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="proceso" class="py-24 px-6 bg-white">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+    <div class="feature-card p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
+      <div class="w-14 h-14 bg-yellow-50 rounded-2xl flex items-center justify-center mb-6">
+        <i data-lucide="zap" class="w-7 h-7 text-yellow-500"></i>
+      </div>
+      <h3 class="text-gray-900 font-bold text-2xl mb-3">Siempre caliente</h3>
+      <p class="text-gray-600 leading-relaxed">Tortilla tradicional recién salida de la máquina cada madrugada para tu mesa.</p>
+    </div>
+    
+    <div class="feature-card p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
+      <div class="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mb-6">
+        <i data-lucide="heart" class="w-7 h-7 text-green-600"></i>
+      </div>
+      <h3 class="text-gray-900 font-bold text-2xl mb-3">100% natural</h3>
+      <p class="text-gray-600 leading-relaxed">Elaboradas con maseca de primera y procesos higiénicos garantizados.</p>
+    </div>
+
+    <div class="feature-card p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
+      <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-6">
+        <i data-lucide="users" class="w-7 h-7 text-yellow-700"></i>
+      </div>
+      <h3 class="text-gray-900 font-bold text-2xl mb-3">Sabor de hogar</h3>
+      <p class="text-gray-600 leading-relaxed">Orgullosamente de García, Nuevo León. Calidad que une a la familia.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion" class="py-24 text-center bg-green-50 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="inline-block p-3 bg-green-100 rounded-full mb-6 text-green-700">
+        <i data-lucide="map-pin" class="w-6 h-6"></i>
+    </div>
+    <h2 class="text-4xl md:text-5xl text-gray-900 font-bold mb-6">Estamos en Paseo de Capellanía</h2>
+    <p class="text-xl mb-10 text-gray-700 font-medium">De Loreto 510, García, N.L.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=De+Loreto+510+Paseo+de+Capellania+Garcia+NL"
+       target="_blank"
+       class="inline-flex items-center gap-3 px-10 py-5 bg-green-600 text-white rounded-2xl font-bold hover:bg-green-700 shadow-xl shadow-green-200 transition-all hover:-translate-y-1">
+      Abrir Google Maps
+      <i data-lucide="external-link" class="w-5 h-5"></i>
+    </a>
+  </div>
+</section>
+
+<footer class="py-12 text-center border-t border-gray-100 text-gray-500 bg-white">
+  <p class="font-medium">© 2026 Tortillería Yolotl HH</p>
+  <p class="text-sm mt-2 italic text-gray-400">García, Nuevo León, México</p>
+</footer>
+
+<a href="https://wa.me/528118966736?text=Hola%20quiero%20hacer%20un%20pedido%20de%20mayoreo"
+   target="_blank"
+   aria-label="Contactar por WhatsApp"
+   class="fixed bottom-6 right-6 bg-green-500 w-16 h-16 rounded-full flex justify-center items-center shadow-2xl z-50 hover:scale-110 active:scale-95 transition-all duration-300">
+  <i data-lucide="message-circle" class="w-8 h-8 text-white"></i>
+</a>
+
+<script src="java.js"></script>
+</body>
+</html>
